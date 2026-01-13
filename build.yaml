@@ -1,3 +1,6 @@
 board: [seeeduino_xiao_ble]
 shield: [revxlp]
-
+include:
+  - board: seeeduino_xiao_ble
+    shield: revxlp_dongle prospector_adapter
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
